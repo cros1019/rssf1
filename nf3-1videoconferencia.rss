@@ -1,8 +1,18 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<rss>
-	<channel>
-		<item>
-			<title></title>
-		</item>
-	</channel>
+<rss version="2.0">
+  <channel>
+    <title>Titulo del RSS</title>
+    <description>Descripción del RSS</description>
+    <link>http://www.google.es</link>
+    <item>
+      <title>Noticias 1 F1</title>
+      <description>Descripción de la noticia 1</description>
+      <link>http://google.es/f1/noticia1</link>
+    </item>
+    <item>
+      <title>Noticias 2 F1</title>
+      <description>Descripción de la noticia 2</description>
+      <link>http://google.es/f1/noticia2</link>
+    </item>
+  </channel>
 </rss>
